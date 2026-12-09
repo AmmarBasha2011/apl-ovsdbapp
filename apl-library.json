@@ -1,20 +1,20 @@
 {
-  "name": "ovsdbapp",
-  "package": "ovsdbapp",
-  "version": "1.0.0",
-  "title": "مكتبة ovsdbapp — مكتبة ovsdbapp للغة APL للغة APL",
-  "description": "مكتبة ovsdbapp للغة APL. كلمات عربية للغة APL تلف حزمة ovsdbapp.",
-  "entry": "ovsdbapp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ovsdbapp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ovsdbapp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ovsdbapp"
+ "name": "ovsdbapp",
+ "package": "ovsdbapp",
+ "version": "1.0.0",
+ "title": "مكتبة ovsdbapp للغة APL",
+ "description": "مكتبة ovsdbapp للغة APL. كلمات عربية للغة APL تلف حزمة ovsdbapp.",
+ "entry": "ovsdbapp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ovsdbapp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ovsdbapp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ovsdbapp"
 }
