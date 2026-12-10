@@ -3,7 +3,7 @@
  "package": "ovsdbapp",
  "version": "1.0.0",
  "title": "مكتبة ovsdbapp للغة APL",
- "description": "مكتبة ovsdbapp للغة APL. كلمات عربية للغة APL تلف حزمة ovsdbapp.",
+ "description": "بناء تطبيقات على قاعدة OVSDB بأسماء عربية: المعاملات والأوامر والواجهة.",
  "entry": "ovsdbapp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
