@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة ovsdbapp للغة APL
 
 مكتبة ovsdbapp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ovsdbapp`.
